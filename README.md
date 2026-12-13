@@ -16,7 +16,7 @@ For teams combining XML reports in CI. Python 3.12+ with Expat 2.6.0+.
 
 [Listed in awesome-testing under Test Report Diagnostics](https://github.com/TheJambo/awesome-testing/blob/1dd0a3270b7465af010207692c0a8ea63866c2fe/README.md#test-report-diagnostics).
 
-[Broken/control demo](https://github.com/sunxiuguo/junit-collision-check#try-the-failure-in-30-seconds) · [pytest CI integration](https://github.com/sunxiuguo/junit-collision-check/tree/master/examples/pytest-ci) · [Input/output contract](https://github.com/sunxiuguo/junit-collision-check/blob/master/docs/contract.md)
+[Broken/control demo](https://github.com/sunxiuguo/junit-collision-check#try-the-failure-in-30-seconds) · [pytest CI integration](https://github.com/sunxiuguo/junit-collision-check/tree/master/examples/pytest-ci) · [Jest/JUnit example](https://github.com/sunxiuguo/junit-collision-check/tree/cc8c82161f55c369d18d3fe408cc287c72b574bf/examples/jest-junit) · [Input/output contract](https://github.com/sunxiuguo/junit-collision-check/blob/master/docs/contract.md)
 
 *A collision-free result is not a passing test run. Keep the test runner's failure gate.*
 
