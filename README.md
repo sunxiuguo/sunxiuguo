@@ -38,6 +38,8 @@ For developers adding regression checks to async workflows. Python 3.10+.
 
 [Blocking/cooperative demo](https://github.com/sunxiuguo/fanout-check#try-it-in-a-checkout) · [Agents SDK component example](https://github.com/sunxiuguo/fanout-check/tree/master/examples/agents-sdk-regression) · [Trace format](https://github.com/sunxiuguo/fanout-check/blob/master/docs/format.md)
 
+An [external replay report](https://github.com/NSPG13/agent-bounties/issues/1880#issuecomment-8116373198) reproduced the blocking/cooperative synthetic fixture verdicts on Python 3.13.5 (reported December 27, 2026).
+
 *Overlap does not establish correct outputs, safe independence, or end-to-end speedup.*
 
 All three are early-stage, MIT-licensed tools with runnable synthetic examples. They run locally without API keys or a hosted service. Start from each repository's source or GitHub release instructions; no npm/PyPI publication is assumed.
