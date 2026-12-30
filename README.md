@@ -1,10 +1,10 @@
-![Lubai — practical tools, inspectable results. Developer tools for test reports, approval histories, and measured concurrency.](assets/profile-header.svg)
+![Lubai — practical tools, inspectable results. CI diagnostics, creative pipelines, and reproducible upstream fixes.](assets/profile-header.svg)
 
 # Hi, I'm Lubai
 
-I build inspectable developer tools and contribute fixes upstream. My current projects help make subtle regressions visible: duplicate test identities, lost approval state, and calls that do not overlap as intended.
+I build inspectable tools for software and creative workflows, and contribute reproducible fixes upstream. My projects catch subtle regressions, preserve authored assets, and make repetitive handoffs easier to verify.
 
-[Explore the tools](#choose-a-tool) · [See upstream contributions](#selected-upstream-contributions) · [Report a reproducible problem](#working-with-these-projects)
+[Developer tools](#choose-a-tool) · [Creative production](#creative-production) · [Upstream contributions](#selected-upstream-contributions) · [Report a problem](#working-with-these-projects)
 
 ## Choose a tool
 
@@ -43,6 +43,18 @@ An [external replay report](https://github.com/NSPG13/agent-bounties/issues/1880
 *Overlap does not establish correct outputs, safe independence, or end-to-end speedup.*
 
 All three are early-stage, MIT-licensed tools with runnable synthetic examples. They run locally without API keys or a hosted service. Start from each repository's source or GitHub release instructions; no npm/PyPI publication is assumed.
+
+## Creative production
+
+Three early-stage projects for artists and game developers. Each has a narrow, reproducible native-tool workflow rather than a promise of universal format compatibility.
+
+- **[SpriteSlot Studio](https://github.com/sunxiuguo/spriteslot-studio)** — Turn separate layered PNG frames into fixed animation rows with reserved slots. Import a prior layout, add frames within reserved capacity, and retain the other actions' coordinates. Includes a local browser UI, CLI and a tested Godot 4.8 raw-file loader. [Start with the sample](https://github.com/sunxiuguo/spriteslot-studio#quick-start).
+- **[Godot Timeline Slices](https://github.com/sunxiuguo/godot-timeline-slices)** — Convert paired Blender timeline markers into a reviewable Godot 4.8 import sidecar without changing the original GLB. [Native importer and synthetic rig acceptance](https://github.com/sunxiuguo/godot-timeline-slices#native-synthetic-acceptance).
+- **[Atlas UV Copy](https://github.com/sunxiuguo/atlas-uv-copy/releases/tag/v0.1.0-preview)** — Copy supported static Blender material Mapping transforms into mesh UV coordinates while retaining the source atlas. Blender 4.3.2 native FBX and synthetic render tested; Toolbag and other target renderers are not certified. [Actual synthetic render comparison and limits](https://github.com/sunxiuguo/atlas-uv-copy#verified-native-test).
+
+[![Native Blender synthetic render comparison: original mapping, unbaked control, and UV export copy.](https://raw.githubusercontent.com/sunxiuguo/atlas-uv-copy/b6d47e6c24f8a8233dc0501a041166d8199bf8d8/native-render-demo.png)](https://github.com/sunxiuguo/atlas-uv-copy#verified-native-test)
+
+*The Atlas image above is an actual synthetic Blender render comparison. All three creative tools are previews validated on synthetic fixtures; outside artist adoption and other runtime environments remain unverified.*
 
 ## Experimental conversational UI
 
@@ -96,7 +108,7 @@ Merged fixes and acknowledged regression feedback in projects maintained by othe
 
 ## Working with these projects
 
-Start with the broken example and its valid control, then check the documented input contract and limits before integrating. Each repository includes development and contribution instructions.
+Start with the documented sample and acceptance checks, then check the input contract and limits before integrating. Each repository includes development and contribution instructions.
 
 For a bug report, open an issue in the relevant repository with the version, expected result, and a minimal synthetic or sanitized example. Review logs and report output for private data before sharing. Please do not post credentials or customer data.
 
