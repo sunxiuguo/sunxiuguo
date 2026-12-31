@@ -44,6 +44,13 @@ An [external replay report](https://github.com/NSPG13/agent-bounties/issues/1880
 
 All three are early-stage, MIT-licensed tools with runnable synthetic examples. They run locally without API keys or a hosted service. Start from each repository's source or GitHub release instructions; no npm/PyPI publication is assumed.
 
+## Self-hosted workflow & licensing workbenches
+
+Two MIT-licensed TypeScript tools with live client-side browser workbenches (zero login, no server upload of user files) and self-hostable CLI / edge runtimes.
+
+- **[FlowStage](https://github.com/sunxiuguo/flowstage)** — Visual semantic node-graph diff, 10-rule production security gate, and Staging → Production promotion mapper for self-hosted n8n workflows, plus a zero-dependency Node CLI and GitHub Action (`v0.1.0`). [Live browser workbench](https://sunxiuguo.github.io/flowstage/) · [GitHub Action](https://github.com/sunxiuguo/flowstage#3-github-action) · [Release v0.1.0](https://github.com/sunxiuguo/flowstage/releases/tag/v0.1.0). *Independent open-source project, not affiliated with n8n GmbH; static checks do not replace manual review of workflow business logic.*
+- **[KeyDock](https://github.com/sunxiuguo/keydock)** — Drop-in Lemon Squeezy License API replacement (`/v1/licenses/{activate,validate,deactivate}`) on Cloudflare Workers + D1 ahead of the March 31, 2027 Lemon Squeezy shutdown, with Ed25519 offline signing, Creem/Stripe/Paddle/Afdian webhooks, and a browser-local migration auditor (`v0.1.0`). [Live migration workbench](https://sunxiuguo.github.io/keydock/) · [Self-host on Workers + D1](https://github.com/sunxiuguo/keydock#self-host-on-cloudflare-workers--d1) · [Release v0.1.0](https://github.com/sunxiuguo/keydock/releases/tag/v0.1.0). *Seamless validation of existing installs requires exporting authentic Lemon Squeezy instance UUIDs (`/v1/license-key-instances`); keys without UUIDs require re-activation or a cutover grace seat.*
+
 ## Creative production
 
 Three early-stage projects for artists and game developers. Each has a narrow, reproducible native-tool workflow rather than a promise of universal format compatibility.
@@ -69,6 +76,8 @@ The walkthrough uses a scripted model and jsdom. Separately, [native-browser run
 ## Selected upstream contributions
 
 Merged fixes and acknowledged regression feedback in projects maintained by others. These links show the actual changes and review history, not ownership of the upstream projects.
+
+- **[Codex Host](https://github.com/BytePioneer-AI/codex-host), December 31, 2026** · Merged [#3662](https://github.com/BytePioneer-AI/codex-host/pull/3662) allowing context handoff from stopped, failed, and rate-limited turns across both turn-action and composer handoff surfaces, verified with 25 Vitest regression tests.
 
 - **December 30, 2026** · Three upstream fixes merged: [Archetype #247](https://github.com/MossabArektout/archetype-py/pull/247) resolves repository-relative annotations/SARIF paths and CODEOWNERS matching for nested subprojects; [advisory-radar #266](https://github.com/mikomiel/advisory-radar/pull/266) treats misleading Apprise HTTP 204 responses as failures eligible for retry; [Linkguard #116](https://github.com/Aws-Abdulsattar/Linkguard/pull/116) corrects Markdown anchor boundaries and improves nested-list marker scanning. [Maintainer confirmation of green CI](https://github.com/Aws-Abdulsattar/Linkguard/pull/116#issuecomment-8235019368).
 
@@ -113,5 +122,7 @@ Merged fixes and acknowledged regression feedback in projects maintained by othe
 Start with the documented sample and acceptance checks, then check the input contract and limits before integrating. Each repository includes development and contribution instructions.
 
 For a bug report, open an issue in the relevant repository with the version, expected result, and a minimal synthetic or sanitized example. Review logs and report output for private data before sharing. Please do not post credentials or customer data.
+
+For fixed-scope 48h setup or migration sprints on [FlowStage](https://github.com/sunxiuguo/flowstage#need-a-48h-fixed-price-setup--zero-downtime-migration-sprint-299450) or [KeyDock](https://github.com/sunxiuguo/keydock#need-a-48h-fixed-price-setup--zero-downtime-migration-sprint-299450) ($299–$450), contact [sunxg5512@gmail.com](mailto:sunxg5512@gmail.com).
 
 <sub>The header is an original illustration. Project diagrams explain workflows; they are not screenshots or benchmark results.</sub>
