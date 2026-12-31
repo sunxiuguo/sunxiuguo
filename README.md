@@ -40,6 +40,8 @@ For developers adding regression checks to async workflows. Python 3.10+.
 
 An [external replay report](https://github.com/NSPG13/agent-bounties/issues/1880#issuecomment-8116373198) reproduced the blocking/cooperative synthetic fixture verdicts on Python 3.13.5 (reported December 27, 2026).
 
+[Listed in awesome-agent-observability](https://github.com/anhermon/awesome-agent-observability/pull/96).
+
 *Overlap does not establish correct outputs, safe independence, or end-to-end speedup.*
 
 All three are early-stage, MIT-licensed tools with runnable synthetic examples. They run locally without API keys or a hosted service. Start from each repository's source or GitHub release instructions; no npm/PyPI publication is assumed.
@@ -78,6 +80,8 @@ The walkthrough uses a scripted model and jsdom. Separately, [native-browser run
 Merged fixes and acknowledged regression feedback in projects maintained by others. These links show the actual changes and review history, not ownership of the upstream projects.
 
 - **[Codex Host](https://github.com/BytePioneer-AI/codex-host), December 31, 2026** · Merged [#3662](https://github.com/BytePioneer-AI/codex-host/pull/3662) allowing context handoff from stopped, failed, and rate-limited turns across both turn-action and composer handoff surfaces, verified with 25 Vitest regression tests.
+
+- **December 31, 2026** · [DockWise #46](https://github.com/ChariPramod/DockWise/pull/46) preserves PortWatch Parquet files on empty or interrupted writes; the [maintainer independently tested 300 replacements with a concurrent reader](https://github.com/ChariPramod/DockWise/pull/46#pullrequestreview-6547296520). [typsphinx #297](https://github.com/YuSabo90002/typsphinx/pull/297) corrects PDF contents-title numbering (17 CI jobs passed); [Token Ledger #27](https://github.com/Zacaria/token-ledger/pull/27) stops advertising an unsupported legacy MCP version (Linux/Windows CI passed). All three merged upstream.
 
 - **December 30, 2026** · Three upstream fixes merged: [Archetype #247](https://github.com/MossabArektout/archetype-py/pull/247) resolves repository-relative annotations/SARIF paths and CODEOWNERS matching for nested subprojects; [advisory-radar #266](https://github.com/mikomiel/advisory-radar/pull/266) treats misleading Apprise HTTP 204 responses as failures eligible for retry; [Linkguard #116](https://github.com/Aws-Abdulsattar/Linkguard/pull/116) corrects Markdown anchor boundaries and improves nested-list marker scanning. [Maintainer confirmation of green CI](https://github.com/Aws-Abdulsattar/Linkguard/pull/116#issuecomment-8235019368).
 
