@@ -16,6 +16,8 @@ For teams combining XML reports in CI. Python 3.12+ with Expat 2.6.0+.
 
 [Listed in awesome-testing under Test Report Diagnostics](https://github.com/TheJambo/awesome-testing/blob/1dd0a3270b7465af010207692c0a8ea63866c2fe/README.md#test-report-diagnostics).
 
+[Reproducible upstream HTTP Release Gate integration example](https://github.com/ppsudipta/HTTP-Release-Gate/blob/bc3f96adf73774ebea31903caab613e6c4043078/examples/junit-identity-check/README.md) — merged into the maintained project on January 1, 2027; demonstrates a synthetic duplicate-versus-distinct identity check alongside the gate's real loopback HTTP outcomes. This is an accepted example, not evidence of production adoption.
+
 [Broken/control demo](https://github.com/sunxiuguo/junit-collision-check#try-the-failure-in-30-seconds) · [pytest CI integration](https://github.com/sunxiuguo/junit-collision-check/tree/master/examples/pytest-ci) · [Jest/JUnit example](https://github.com/sunxiuguo/junit-collision-check/tree/cc8c82161f55c369d18d3fe408cc287c72b574bf/examples/jest-junit) · [Input/output contract](https://github.com/sunxiuguo/junit-collision-check/blob/master/docs/contract.md)
 
 *A collision-free result is not a passing test run. Keep the test runner's failure gate.*
@@ -78,6 +80,8 @@ The walkthrough uses a scripted model and jsdom. Separately, [native-browser run
 ## Selected upstream contributions
 
 Merged fixes and acknowledged regression feedback in projects maintained by others. These links show the actual changes and review history, not ownership of the upstream projects.
+
+- **January 1, 2027 / December 31, 2026** · [LEO Agent #588](https://github.com/shoaibyazdani/leo-agent/pull/588) keeps the original run cancellable and preserves new drafts when a second server-bound submit arrives during a run. [OpenModelRouter #10](https://github.com/Zacaria/openmodelrouter/pull/10) rejects malformed non-streaming upstream JSON before relaying a successful response. Both fixes were merged by the upstream maintainers, with regression tests and CI evidence in the linked PRs. These are accepted upstream contributions, not claims of downstream deployment or adoption.
 
 - **[Codex Host](https://github.com/BytePioneer-AI/codex-host), December 31, 2026** · Merged [#3662](https://github.com/BytePioneer-AI/codex-host/pull/3662) allowing context handoff from stopped, failed, and rate-limited turns across both turn-action and composer handoff surfaces, verified with 25 Vitest regression tests.
 
