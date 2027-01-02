@@ -4,7 +4,17 @@
 
 I build inspectable tools for software and creative workflows, and contribute reproducible fixes upstream. My projects catch subtle regressions, preserve authored assets, and make repetitive handoffs easier to verify.
 
-[Developer tools](#choose-a-tool) · [Creative production](#creative-production) · [Document & CAD proofing](#document--cad-proofing) · [Upstream contributions](#selected-upstream-contributions) · [Report a problem](#working-with-these-projects)
+[Developer tools](#choose-a-tool) · [Genealogy plugin](#genealogy-census-workflow) · [Creative production](#creative-production) · [Document & CAD proofing](#document--cad-proofing) · [Upstream contributions](#selected-upstream-contributions) · [Report a problem](#working-with-these-projects)
+
+## Genealogy census workflow
+
+**[Census Ledger](https://github.com/sunxiuguo/gramps-census-ledger)** — Review English census transcriptions and create private new-person records in Gramps Web using an existing matching Source and Place.
+
+[Available through the official Gramps Web plugin mirror](https://plugins.grampsweb.org/index.json) · [Version 0.3.1](https://github.com/sunxiuguo/gramps-census-ledger/releases/tag/v0.3.1) · [Catalog inclusion reviewed and merged by the maintainer](https://github.com/DavidMStraub/gramps-web-plugins/pull/7).
+
+<a href="https://github.com/sunxiuguo/gramps-census-ledger/releases/tag/v0.3.1"><img src="https://raw.githubusercontent.com/sunxiuguo/gramps-census-ledger/da003ed03df0756a1209582c69db72dd2ef142ca/docs/committed-desktop.png" alt="Actual synthetic Gramps Web census transcription workflow, showing confirmed private records after commit." width="590" /></a>
+
+*Experimental plugin, independently developed. The official mirror serves the same module hash verified in the local synthetic test. Use a disposable tree; existing-person linking and production genealogy are not certified. Catalog inclusion is not external installation or adoption.*
 
 ## Choose a tool
 
