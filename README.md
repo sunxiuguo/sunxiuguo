@@ -4,7 +4,7 @@
 
 I build inspectable tools for software and creative workflows, and contribute reproducible fixes upstream. My projects catch subtle regressions, preserve authored assets, and make repetitive handoffs easier to verify.
 
-[Developer tools](#choose-a-tool) · [Creative production](#creative-production) · [Upstream contributions](#selected-upstream-contributions) · [Report a problem](#working-with-these-projects)
+[Developer tools](#choose-a-tool) · [Creative production](#creative-production) · [Document & CAD proofing](#document--cad-proofing) · [Upstream contributions](#selected-upstream-contributions) · [Report a problem](#working-with-these-projects)
 
 ## Choose a tool
 
@@ -66,6 +66,17 @@ Three early-stage projects for artists and game developers. Each has a narrow, r
 [![Native Blender synthetic render comparison: original mapping, unbaked control, and UV export copy.](https://raw.githubusercontent.com/sunxiuguo/atlas-uv-copy/b6d47e6c24f8a8233dc0501a041166d8199bf8d8/native-render-demo.png)](https://github.com/sunxiuguo/atlas-uv-copy#verified-native-test)
 
 *The Atlas image above is an actual synthetic Blender render comparison. All three creative tools are previews validated on synthetic fixtures; outside artist adoption and other runtime environments remain unverified.*
+
+## Document & CAD proofing
+
+Two local, experimental proofing tools for people preparing publications or CAD handoffs.
+
+- **[Folio Proof Check](https://github.com/sunxiuguo/folio-proof-check)** — Review printed table-of-contents locators against PDF pages and title candidates, and compare explicitly paired source image colors against PDF image samples. [Native Typst 0.15.1 Linux synthetic proof](https://github.com/sunxiuguo/folio-proof-check/blob/9c6d3c7f4b5bc3edb06ae56a083edd451639d86f/README.md#optional-source-image-color-semantics-check-experimental) distinguishes a preserved profile from a mislabeled one. It is not a general PDF/press certification.
+- **[Plate Midsurface](https://github.com/sunxiuguo/plate-midsurface)** — Extract an exportable intermediate CAD shell from selected, supported uniform-thickness skins without modifying the source solid. [FreeCAD 1.0 native geometry demo](https://github.com/sunxiuguo/plate-midsurface/blob/aedc7a7768ae1a6412be7a608c4075ec000a7d16/README.md#reproducible-native-bend-example) · [Official FreeCAD 26.3 Linux hosted compatibility run](https://github.com/sunxiuguo/plate-midsurface/actions/runs/53253647051). Geometry only, not FEM/solver approval.
+
+<a href="https://github.com/sunxiuguo/plate-midsurface/blob/aedc7a7768ae1a6412be7a608c4075ec000a7d16/README.md#reproducible-native-bend-example"><img src="https://raw.githubusercontent.com/sunxiuguo/plate-midsurface/aedc7a7768ae1a6412be7a608c4075ec000a7d16/examples/native-bend.svg" width="480" alt="Actual native FreeCAD synthetic 90-degree bend cross-section, inner R10, midsurface R11 and outer R12 millimetres."/></a>
+
+*Native synthetic geometry illustration, not a GUI screenshot, FEM result, or customer project.*
 
 ## Experimental conversational UI
 
